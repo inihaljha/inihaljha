@@ -1,34 +1,104 @@
-<h1 align="center">Hi 👋, I'm Nihal Jha</h1>
-<h3 align="center">AI/ML Explorer. Backend Engineer. Competitive Programmer. I build intelligent systems, engineer reliable software, and turn ambitious ideas into working products.</h3>
+# Hey, I'm Nihal Jha 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=inihaljha&label=Profile%20views&color=0e75b6&style=flat" alt="inihaljha" /> </p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=AI%2FML+Explorer+%7C+Backend+Builder;Exploring+Agentic+AI+%26+LLM+Systems;Building+things+that+solve+real+problems](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=650\&lines=AI%2FML+Explorer+%7C+Backend+Builder;Exploring+Agentic+AI+%26+LLM+Systems;Building+things+that+solve+real+problems)" alt="Typing SVG" />
+\</p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=inihaljha" alt="inihaljha" /></a> </p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/inihaljha](https://github.com/inihaljha)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-inihaljha-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-inihaljha-181717?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+&#x20; \<a href="[https://linkedin.com/in/inihaljha](https://linkedin.com/in/inihaljha)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:inihaljha\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
-<p align="left"> <a href="https://twitter.com/inihaljha" target="blank"><img src="https://img.shields.io/twitter/follow/inihaljha?logo=twitter&style=for-the-badge" alt="inihaljha" /></a> </p>
+\<p align="center">
+&#x20; \<i>Aut viam inveniam aut faciam — I shall either find a way or make one.\</i>
+\</p>
 
-- 🔭 I’m currently working on [Agent Memory Repair Lab](https://github.com/inihaljha/agent-memory-repair-lab?utm_source=chatgpt.com)
+---
 
-- 🌱 I’m currently learning **Machine Learning, Agentic AI, LLM Engineering, and advanced Data Structures & Algorithms.**
+### 👨‍💻 About Me
 
-- 👯 I’m looking to collaborate on **AI/ML, Agentic AI, LLM-powered applications, and open-source backend projects.**
+- 🎓 B.Tech IT student at MAIT, Delhi.
+- 🤖 Exploring Machine Learning, Generative AI and Agentic AI.
+- ⚙️ Interested in LLM systems, backend engineering and software reliability.
+- 💡 I enjoy turning complex ideas into practical, working products.
+- 👯 Open to collaborating on AI/ML, Agentic AI and open-source projects.
+- 📫 Reach me at [**inihaljha@gmail.com**](mailto\:inihaljha@gmail.com)
 
-- 💬 Ask me about **Python, AI/ML, Agentic AI, LLM systems, backend engineering, and Algorithms**
+### 🔭 Currently Building
 
-- 📫 How to reach me **inihaljha@gmail.com**
+[**Agent Memory Repair Lab**](https://github.com/inihaljha/agent-memory-repair-lab)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/inihaljha" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="inihaljha" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/inihaljha" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="inihaljha" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/inihaljha" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="inihaljha" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/inihaljha" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="inihaljha" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/inihaljha" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="inihaljha" height="30" width="40" /></a>
-</p>
+An experimental framework exploring memory corruption, evidence-based repair, and recovery safety in AI agents.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.cypress.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg" alt="cypress" width="40" height="40"/> </a> <a href="https://d3js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://zapier.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/zapier/zapier-icon.svg" alt="zapier" width="40" height="40"/> </a> </p>
+### 🚀 Featured Projects
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=inihaljha&show_icons=true&locale=en" alt="inihaljha" /></p>
+\<table>
+&#x20; \<tr>
+&#x20;   \<td width="50%">
+&#x20;     \<h3>\<a href="[https://github.com/inihaljha/agent-memory-repair-lab](https://github.com/inihaljha/agent-memory-repair-lab)">Agent Memory Repair Lab\</a>\</h3>
+&#x20;     \<p>Experimental framework for investigating memory corruption, evidence-based repair and recovery safety in AI agents.\</p>
+&#x20;     \<p>\<strong>Python · AI Agents · Memory Systems\</strong>\</p>
+&#x20;   \</td>
+&#x20;   \<td width="50%">
+&#x20;     \<h3>\<a href="[https://github.com/inihaljha/mcp-agentic-commerce-orchestrator](https://github.com/inihaljha/mcp-agentic-commerce-orchestrator)">Twiggy Genie\</a>\</h3>
+&#x20;     \<p>An MCP-powered agentic food commerce platform with restaurant discovery, conversational ordering, transaction safeguards and human-authorized checkout.\</p>
+&#x20;     \<p>\<strong>Python · FastAPI · Next.js · TypeScript · MCP\</strong>\</p>
+&#x20;   \</td>
+&#x20; \</tr>
+&#x20; \<tr>
+&#x20;   \<td width="50%">
+&#x20;     \<h3>\<a href="[https://github.com/inihaljha/PDFbrain](https://github.com/inihaljha/PDFbrain)">PDFbrain\</a>\</h3>
+&#x20;     \<p>A PDF-focused software project. Explore the repository for implementation details.\</p>
+&#x20;   \</td>
+&#x20;   \<td width="50%">
+&#x20;     \<h3>\<a href="[https://github.com/inihaljha](https://github.com/inihaljha)">More Projects\</a>\</h3>
+&#x20;     \<p>Exploring ideas, building experiments and documenting what I learn along the way.\</p>
+&#x20;   \</td>
+&#x20; \</tr>
+\</table>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=inihaljha&" alt="inihaljha" /></p>
+### 🛠️ Languages & Tools
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,cpp,js,ts,fastapi,react,nextjs,html,css,tailwind,sqlite,postgres,mysql,docker,git,github,linux,vscode&perline=9](https://skillicons.dev/icons?i=python,cpp,js,ts,fastapi,react,nextjs,html,css,tailwind,sqlite,postgres,mysql,docker,git,github,linux,vscode\&perline=9)" />
+\</p>
+
+### 📊 GitHub Analytics
+
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=inihaljha&show_icons=true&rank_icon=github&include_all_commits=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=inihaljha\&show_icons=true\&rank_icon=github\&include_all_commits=true\&theme=tokyonight\&hide_border=true)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=inihaljha&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=inihaljha\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=inihaljha&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=inihaljha\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" />
+\</p>
+
+### 📈 Contribution Activity
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=inihaljha&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=inihaljha\&theme=tokyo-night\&hide_border=true\&area=true)" alt="Contribution Activity Graph" />
+\</p>
+
+### 🏆 GitHub Achievements
+
+\<p align="center">
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=inihaljha&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1](https://github-profile-trophy.vercel.app/?username=inihaljha\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8\&row=1)" alt="GitHub Trophies" />
+\</p>
+
+### 🌐 Competitive Programming
+
+\<p align="center">   \<a href="[https://www.codechef.com/users/inihaljha](https://www.codechef.com/users/inihaljha)">CodeChef\</a> ·   \<a href="[https://codeforces.com/profile/inihaljha](https://codeforces.com/profile/inihaljha)">Codeforces\</a> ·   \<a href="[https://leetcode.com/inihaljha](https://leetcode.com/inihaljha)">LeetCode\</a> \</p>
+
+---
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/Public%20Repositories-dynamic-blue?style=flat&logo=github](https://img.shields.io/badge/Public%20Repositories-dynamic-blue?style=flat\&logo=github)" alt="Public repositories" />   \<img src="[https://komarev.com/ghpvc/?username=inihaljha&label=Profile%20Views&color=blueviolet&style=flat](https://komarev.com/ghpvc/?username=inihaljha\&label=Profile%20Views\&color=blueviolet\&style=flat)" alt="Profile views" /> \</p>
+
+\<p align="center">   \<i>Building. Breaking. Learning. Repeating.\</i> \</p>
